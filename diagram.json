@@ -1,0 +1,775 @@
+{
+  "version": 1,
+  "author": "Hexapod V0.2",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 130,
+      "left": 0,
+      "attrs": {
+        "flashSize": "8"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FL_label",
+      "top": -140,
+      "left": -560,
+      "attrs": {
+        "text": "FL \u2014 LEFT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FL_coxa",
+      "top": -110,
+      "left": -560,
+      "attrs": {
+        "label": "FL Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FL_femur",
+      "top": -110,
+      "left": -410,
+      "attrs": {
+        "label": "FL Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FL_tibia",
+      "top": -110,
+      "left": -260,
+      "attrs": {
+        "label": "FL Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ML_label",
+      "top": 100,
+      "left": -560,
+      "attrs": {
+        "text": "ML \u2014 LEFT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "ML_coxa",
+      "top": 130,
+      "left": -560,
+      "attrs": {
+        "label": "ML Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "ML_femur",
+      "top": 130,
+      "left": -410,
+      "attrs": {
+        "label": "ML Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "ML_tibia",
+      "top": 130,
+      "left": -260,
+      "attrs": {
+        "label": "ML Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RL_label",
+      "top": 340,
+      "left": -560,
+      "attrs": {
+        "text": "RL \u2014 LEFT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RL_coxa",
+      "top": 370,
+      "left": -560,
+      "attrs": {
+        "label": "RL Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RL_femur",
+      "top": 370,
+      "left": -410,
+      "attrs": {
+        "label": "RL Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RL_tibia",
+      "top": 370,
+      "left": -260,
+      "attrs": {
+        "label": "RL Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FR_label",
+      "top": -140,
+      "left": 230,
+      "attrs": {
+        "text": "FR \u2014 RIGHT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FR_coxa",
+      "top": -110,
+      "left": 230,
+      "attrs": {
+        "label": "FR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FR_femur",
+      "top": -110,
+      "left": 380,
+      "attrs": {
+        "label": "FR Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "FR_tibia",
+      "top": -110,
+      "left": 530,
+      "attrs": {
+        "label": "FR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "MR_label",
+      "top": 100,
+      "left": 230,
+      "attrs": {
+        "text": "MR \u2014 RIGHT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "MR_coxa",
+      "top": 130,
+      "left": 230,
+      "attrs": {
+        "label": "MR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "MR_femur",
+      "top": 130,
+      "left": 380,
+      "attrs": {
+        "label": "MR Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "MR_tibia",
+      "top": 130,
+      "left": 530,
+      "attrs": {
+        "label": "MR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RR_label",
+      "top": 340,
+      "left": 230,
+      "attrs": {
+        "text": "RR \u2014 RIGHT"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RR_coxa",
+      "top": 370,
+      "left": 230,
+      "attrs": {
+        "label": "RR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RR_femur",
+      "top": 370,
+      "left": 380,
+      "attrs": {
+        "label": "RR Femur"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "RR_tibia",
+      "top": 370,
+      "left": 530,
+      "attrs": {
+        "label": "RR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "front",
+      "top": -200,
+      "left": 0,
+      "attrs": {
+        "text": "FRONT"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rear",
+      "top": 600,
+      "left": 0,
+      "attrs": {
+        "text": "REAR"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FL_coxa_caption",
+      "top": -32,
+      "left": -560,
+      "attrs": {
+        "text": "FL Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FL_femur_caption",
+      "top": -32,
+      "left": -410,
+      "attrs": {
+        "text": "FL Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FL_tibia_caption",
+      "top": -32,
+      "left": -260,
+      "attrs": {
+        "text": "FL Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ML_coxa_caption",
+      "top": 208,
+      "left": -560,
+      "attrs": {
+        "text": "ML Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ML_femur_caption",
+      "top": 208,
+      "left": -410,
+      "attrs": {
+        "text": "ML Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ML_tibia_caption",
+      "top": 208,
+      "left": -260,
+      "attrs": {
+        "text": "ML Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RL_coxa_caption",
+      "top": 448,
+      "left": -560,
+      "attrs": {
+        "text": "RL Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RL_femur_caption",
+      "top": 448,
+      "left": -410,
+      "attrs": {
+        "text": "RL Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RL_tibia_caption",
+      "top": 448,
+      "left": -260,
+      "attrs": {
+        "text": "RL Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FR_coxa_caption",
+      "top": -32,
+      "left": 230,
+      "attrs": {
+        "text": "FR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FR_femur_caption",
+      "top": -32,
+      "left": 380,
+      "attrs": {
+        "text": "FR Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "FR_tibia_caption",
+      "top": -32,
+      "left": 530,
+      "attrs": {
+        "text": "FR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "MR_coxa_caption",
+      "top": 208,
+      "left": 230,
+      "attrs": {
+        "text": "MR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "MR_femur_caption",
+      "top": 208,
+      "left": 380,
+      "attrs": {
+        "text": "MR Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "MR_tibia_caption",
+      "top": 208,
+      "left": 530,
+      "attrs": {
+        "text": "MR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RR_coxa_caption",
+      "top": 448,
+      "left": 230,
+      "attrs": {
+        "text": "RR Coxa"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RR_femur_caption",
+      "top": 448,
+      "left": 380,
+      "attrs": {
+        "text": "RR Femur"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "RR_tibia_caption",
+      "top": 448,
+      "left": 530,
+      "attrs": {
+        "text": "RR Tibia"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "walkButton",
+      "top": -110,
+      "left": 45,
+      "attrs": {
+        "color": "green",
+        "label": "Hold W: walk",
+        "key": "W",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:4",
+      "FL_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "FL_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FL_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:5",
+      "FL_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "FL_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FL_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:6",
+      "FL_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "FL_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FL_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:7",
+      "ML_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "ML_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ML_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:8",
+      "ML_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "ML_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ML_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:9",
+      "ML_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "ML_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ML_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:10",
+      "RL_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "RL_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RL_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:11",
+      "RL_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "RL_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RL_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:12",
+      "RL_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "RL_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RL_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:13",
+      "FR_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "FR_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FR_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:14",
+      "FR_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "FR_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FR_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:15",
+      "FR_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "FR_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "FR_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:16",
+      "MR_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "MR_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "MR_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:17",
+      "MR_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "MR_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "MR_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:18",
+      "MR_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "MR_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "MR_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:21",
+      "RR_coxa:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "RR_coxa:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RR_coxa:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:1",
+      "RR_femur:PWM",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "RR_femur:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RR_femur:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "RR_tibia:PWM",
+      "blue",
+      []
+    ],
+    [
+      "esp:5V",
+      "RR_tibia:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "RR_tibia:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:39",
+      "walkButton:1.l",
+      "purple",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "walkButton:2.l",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
