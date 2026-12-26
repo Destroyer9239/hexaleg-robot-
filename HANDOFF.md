@@ -1,5 +1,9 @@
 # Hexapod handoff — updated 2026-09-22
 
+## 2026-12-27: README, tests on every system, CI
+
+README is now short; the full text moved to `docs/REFERENCE.md` with its garbled characters fixed. `test/run_host_tests.py` uses the system C++ compiler when ziglang is not installed, so it also runs on Linux and Mac. Windows with ziglang keeps the same command as before, but that path was NOT rerun. `.github/workflows/test.yml` runs the host tests on Linux. Host tests PASS on Linux. No firmware changed; no Wokwi run.
+
 ## Current checkpoint
 
 LATEST FIX: user log showed WALK FORWARD then WALK STOP/Returning to STAND, without Gait phases. A regression requiring FL lift within 200 simulated ms reproduced the unnecessary 1400 ms no-op centering delay. Leg::moveAt now skips unchanged poses; walkForward starts the first phase immediately when centered and reports centering when necessary. Regression and full controller host suite PASS. Firmware rebuild SUCCESS: 290573 bytes flash, 20208 bytes RAM. Wiring/artifact validator PASS. Actual updated Wokwi motor movement still requires user acceptance; no screen automation used. User must hold W continuously with circuit focus, or send serial walk + Enter then stop + Enter. Restart Wokwi to load rebuilt firmware.
